@@ -138,7 +138,7 @@
                     android:padding="16dp">
 
                     <TextView
-                        android:text="May"
+                        android:text="December"
                         android:textSize="16sp"
                         android:textColor="#FFFFFF"
                         android:layout_width="wrap_content"
@@ -155,6 +155,218 @@
                 </LinearLayout>
 
             </FrameLayout>
+
+            <!-- ===== TRANSACTIONS ===== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Transactions"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#111111"/>
+
+            <!-- ===== TRANSACTION ITEM 1===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Avatar -->
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_user"
+                    android:contentDescription="User"/>
+
+                <!-- Name + progress -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sukhbirpal Dhalan"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#777"/>
+
+                    <ProgressBar
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="6dp"
+                        android:layout_marginTop="6dp"
+                        android:progress="20"
+                        android:progressTint="#4FC3F7"
+                        android:backgroundTint="#E0E0E0"/>
+                </LinearLayout>
+
+                <!-- Amount + percent -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical"
+                    android:gravity="end">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$340.40"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#777"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="20%"
+                        android:textSize="12sp"
+                        android:textColor="#999"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- ===== TRANSACTION ITEM 2===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Avatar -->
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_user"
+                    android:contentDescription="User"/>
+
+                <!-- Name + progress -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Stanislav Stankevich"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#777"/>
+
+                    <ProgressBar
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="6dp"
+                        android:layout_marginTop="6dp"
+                        android:progress="47"
+                        android:progressTint="#4FC3F7"
+                        android:backgroundTint="#E0E0E0"/>
+                </LinearLayout>
+
+                <!-- Amount + percent -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical"
+                    android:gravity="end">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$776.60"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#777"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="47%"
+                        android:textSize="12sp"
+                        android:textColor="#999"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- ===== TRANSACTION ITEM 3===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Avatar -->
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_user"
+                    android:contentDescription="User"/>
+
+                <!-- Name + progress -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ding Liren"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#777"/>
+
+                    <ProgressBar
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="6dp"
+                        android:layout_marginTop="6dp"
+                        android:progress="33"
+                        android:progressTint="#4FC3F7"
+                        android:backgroundTint="#E0E0E0"/>
+                </LinearLayout>
+
+                <!-- Amount + percent -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical"
+                    android:gravity="end">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$558.50"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#777"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="33%"
+                        android:textSize="12sp"
+                        android:textColor="#999"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
 
 
         </LinearLayout>
